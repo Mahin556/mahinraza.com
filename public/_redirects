@@ -1,8 +1,8 @@
 # Cloudflare Pages URL redirects
 /projects / 301
 /projects/ / 301
-/blog https://blog.mahinraza.online 301
-/blogs https://blog.mahinraza.online 301
+/blog https://blogs.mahinraza.com 301
+/blogs https://blogs.mahinraza.com 301
 /github https://github.com/Mahin556 302
 /linkedin https://www.linkedin.com/in/mahinraza/ 302
 /twitter https://x.com/Mahin556 302

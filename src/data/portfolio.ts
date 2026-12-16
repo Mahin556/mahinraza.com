@@ -16,9 +16,9 @@ export interface ExternalBlogPost {
 }
 
 export const PORTFOLIO_CONFIG = {
-  siteUrl: 'https://portfolio.mahinraza.online',
-  blogUrl: 'https://blog.mahinraza.online',
-  repoUrl: 'https://github.com/Mahin556/portfolio.mahinraza.online',
+  siteUrl: 'https://mahinraza.com',
+  blogUrl: 'https://blogs.mahinraza.com',
+  repoUrl: 'https://github.com/Mahin556/mahinraza.com',
   defaultOgImage: '/og-default.png',
 
   person: {
@@ -26,8 +26,8 @@ export const PORTFOLIO_CONFIG = {
     username: 'Mahin556',
     role: 'DevOps & Cloud Engineer',
     taglinePrefix: 'DevOps & Cloud Engineer. Writing at',
-    taglineLinkLabel: 'blog.mahinraza.online.',
-    taglineLinkUrl: 'https://blog.mahinraza.online',
+    taglineLinkLabel: 'blogs.mahinraza.com.',
+    taglineLinkUrl: 'https://blogs.mahinraza.com',
     shortBio:
       "I'm a DevOps and Cloud Engineer who enjoys working with Linux, Kubernetes, and cloud technologies. I like building things, automating repetitive tasks, exploring new tools, and solving infrastructure problems.",
     email: 'mahinraza317@gmail.com',
@@ -49,7 +49,7 @@ export const PORTFOLIO_CONFIG = {
   links: [
     {
       label: 'Engineering Blog',
-      url: 'https://blog.mahinraza.online',
+      url: 'https://blogs.mahinraza.com',
       external: true,
     },
     {

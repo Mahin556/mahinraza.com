@@ -1,17 +1,17 @@
 # Mahin Raza — DevOps & Cloud Engineer Portfolio
 
-Minimalist personal DevOps, Cloud & Site Reliability Engineering portfolio built with **Astro 5 + Tailwind CSS + TypeScript** and configured for zero-database static deployment on **Cloudflare Pages** at [`https://portfolio.mahinraza.online`](https://portfolio.mahinraza.online).
+Minimalist personal DevOps, Cloud & Site Reliability Engineering portfolio built with **Astro 5 + Tailwind CSS + TypeScript** and configured for zero-database static deployment on **Cloudflare Pages** at [`https://mahinraza.com`](https://mahinraza.com).
 
-Designed as a cohesive companion to [`https://blog.mahinraza.online`](https://blog.mahinraza.online).
+Designed as a cohesive companion to [`https://blogs.mahinraza.com`](https://blogs.mahinraza.com).
 
 ---
 
 ## Key Features
 
 - **Minimalist Single-Screen Layout:** Clean typographic identity, bold vertical link list with smooth slide-and-arrow hover transitions (inspired by `nawazdhandala.com`), and direct contact note.
-- **Unified Brand & Theme System:** Preserves the Slate + Teal engineering aesthetic, typography (`Plus Jakarta Sans`, `Inter`, `JetBrains Mono`), and zero-FOUC Dark/Light theme toggle shared with `blog.mahinraza.online`.
+- **Unified Brand & Theme System:** Preserves the Slate + Teal engineering aesthetic, typography (`Plus Jakarta Sans`, `Inter`, `JetBrains Mono`), and zero-FOUC Dark/Light theme toggle shared with `blogs.mahinraza.com`.
 - **Interactive DevOps Terminal:** Browser-based shell (`mahin@cloud-node:~/portfolio`) supporting both one-click preset chips and typed commands (`whoami`, `skills`, `blogs`, `contact`, `theme`, `help`, `clear`), plus `/` quick focus.
-- **Automatic Blog Sync (`blog.mahinraza.online`):** Pre-loads recent articles at build time (with offline fallback) and progressively refreshes the terminal's `blogs` feed in the browser whenever new articles go live.
+- **Automatic Blog Sync (`blogs.mahinraza.com`):** Pre-loads recent articles at build time (with offline fallback) and progressively refreshes the terminal's `blogs` feed in the browser whenever new articles go live.
 - **Full SEO & Structured Data:** Canonical URLs, OpenGraph & Twitter cards, `ProfilePage` + `Person` JSON-LD schema, `/sitemap-index.xml`, `robots.txt`, and Cloudflare Pages `_headers` & `_redirects`.
 
 ---

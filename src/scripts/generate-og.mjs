@@ -5,7 +5,17 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '../..');
-const BLOG_DIR = path.resolve(ROOT_DIR, '../blog.mahinraza.online');
+const parentDir = path.resolve(ROOT_DIR, '..');
+const candidateBlogDirs = [
+  path.join(parentDir, 'blogs.mahinraza.com'),
+  ...fs
+    .readdirSync(parentDir, { withFileTypes: true })
+    .filter((d) => d.isDirectory() && d.name.startsWith('blog'))
+    .map((d) => path.join(parentDir, d.name)),
+];
+const BLOG_DIR =
+  candidateBlogDirs.find((dir) => fs.existsSync(path.join(dir, 'package.json'))) ??
+  candidateBlogDirs[0];
 
 const requireFromBlog = createRequire(path.join(BLOG_DIR, 'package.json'));
 const { createCanvas, GlobalFonts } = requireFromBlog('@napi-rs/canvas');
@@ -32,7 +42,7 @@ function drawRoundedRect(ctx, x, y, w, h, r) {
 const canvas = createCanvas(1280, 720);
 const ctx = canvas.getContext('2d');
 
-// Outer slate backdrop matching blog.mahinraza.online
+// Outer slate backdrop matching blogs.mahinraza.com
 ctx.fillStyle = '#0b1120';
 ctx.fillRect(0, 0, 1280, 720);
 
@@ -120,11 +130,11 @@ ctx.stroke();
 // Footer metadata
 ctx.fillStyle = '#cbd5e1';
 ctx.font = '700 22px "Poppins", sans-serif';
-ctx.fillText('portfolio.mahinraza.online', 96, 604);
+ctx.fillText('mahinraza.com', 96, 604);
 
 ctx.fillStyle = '#2dd4bf';
 ctx.font = '700 22px "Poppins", sans-serif';
-const handle = 'blog.mahinraza.online  ·  @Mahin556';
+const handle = 'blogs.mahinraza.com  ·  @Mahin556';
 const handleWidth = ctx.measureText(handle).width;
 ctx.fillText(handle, 1184 - handleWidth, 604);
 

@@ -1,12 +1,12 @@
 # Portfolio Website Development & Blog Integration
 
-Created a dedicated **DevOps & Cloud Engineering Portfolio** at [portfolio.mahinraza.online](https://portfolio.mahinraza.online) and updated the existing blog at [blog.mahinraza.online](https://blog.mahinraza.online) to integrate both platforms.
+Created a dedicated **DevOps & Cloud Engineering Portfolio** at [mahinraza.com](https://mahinraza.com) and updated the existing blog at [blogs.mahinraza.com](https://blogs.mahinraza.com) to integrate both platforms.
 
 The portfolio is built using **Astro 5, Tailwind CSS, and TypeScript**, with a static architecture designed for deployment on Cloudflare Pages. It follows the same Slate & Teal design system, typography, and dark/light theme as the blog.
 
 ---
 
-## 1. Portfolio Website — `portfolio.mahinraza.online`
+## 1. Portfolio Website — `mahinraza.com`
 
 Developed a dedicated portfolio to showcase DevOps and Cloud Engineering skills, technical projects, engineering experience, and technical writing.
 
@@ -65,7 +65,7 @@ Added dedicated sections highlighting four core engineering areas:
 #### 1.7 Automatic Blog Integration
 - Implemented blog integration using `src/lib/blogs.ts`.
 - Added client-side fetching of the blog search index:
-  `https://blog.mahinraza.online/search-index.json`
+  `https://blogs.mahinraza.com/search-index.json`
 - Newly published blog posts automatically appear on the portfolio without requiring manual updates.
 
 #### 1.8 Command Palette
@@ -102,7 +102,7 @@ Implemented the following supporting components and configurations:
 
 ---
 
-## 2. Blog Website Updates — `blog.mahinraza.online`
+## 2. Blog Website Updates — `blogs.mahinraza.com`
 
 Updated the existing blog to use the new portfolio URL and established cross-origin access for automatic blog feed integration.
 
@@ -110,7 +110,7 @@ Updated the existing blog to use the new portfolio URL and established cross-ori
 
 Replaced the previous portfolio references with:
 
-`https://portfolio.mahinraza.online`
+`https://mahinraza.com`
 
 Updated the following files:
 
@@ -146,8 +146,8 @@ The two websites now work together as a connected personal engineering platform.
 
 | Platform | Purpose | URL |
 |---|---|---|
-| Portfolio | Professional profile, skills, projects, and engineering showcase | [portfolio.mahinraza.online](https://portfolio.mahinraza.online) |
-| Blog | Technical articles, documentation, experiments, and engineering learnings | [blog.mahinraza.online](https://blog.mahinraza.online) |
+| Portfolio | Professional profile, skills, projects, and engineering showcase | [mahinraza.com](https://mahinraza.com) |
+| Blog | Technical articles, documentation, experiments, and engineering learnings | [blogs.mahinraza.com](https://blogs.mahinraza.com) |
 
 ### Integration Flow
 

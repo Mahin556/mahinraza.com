@@ -8,18 +8,23 @@ import {
 
 /**
  * Loads latest blog articles at build time:
- * 1. Checks sibling ../blog.mahinraza.online/dist/search-index.json if present locally.
- * 2. Tries fetching https://blog.mahinraza.online/search-index.json during online CI builds.
+ * 1. Checks sibling ../blogs.mahinraza.com/dist/search-index.json (or any sibling blog* folder) if present locally.
+ * 2. Tries fetching https://blogs.mahinraza.com/search-index.json during online CI builds.
  * 3. Falls back cleanly to FALLBACK_BLOG_POSTS so builds always succeed offline or in sandboxes.
  */
 export async function loadLatestBlogs(limit = 6): Promise<ExternalBlogPost[]> {
   // 1. Try local sibling blog build index if available
   try {
-    const siblingIndex = path.resolve(
-      process.cwd(),
-      '../blog.mahinraza.online/dist/search-index.json'
-    );
-    if (fs.existsSync(siblingIndex)) {
+    const parentDir = path.resolve(process.cwd(), '..');
+    const candidateIndexes = [
+      path.join(parentDir, 'blogs.mahinraza.com', 'dist', 'search-index.json'),
+      ...fs
+        .readdirSync(parentDir, { withFileTypes: true })
+        .filter((d) => d.isDirectory() && d.name.startsWith('blog'))
+        .map((d) => path.join(parentDir, d.name, 'dist', 'search-index.json')),
+    ];
+    const siblingIndex = candidateIndexes.find((p) => fs.existsSync(p));
+    if (siblingIndex) {
       const raw = fs.readFileSync(siblingIndex, 'utf-8');
       const parsed = JSON.parse(raw);
       if (Array.isArray(parsed) && parsed.length > 0) {

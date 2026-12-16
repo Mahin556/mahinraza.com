@@ -65,7 +65,7 @@ const terminalPayload = {
       <div class="text-slate-400 break-words">
         <span class="text-teal-400 font-semibold">mahin@cloud-node</span>:<span class="text-cyan-400">~</span>$ cat whoami.yaml
       </div>
-      <pre class="mt-1.5 whitespace-pre-wrap break-words text-[11px] sm:text-[11.5px] leading-relaxed text-slate-300"><span class="text-teal-400">apiVersion:</span> engineer.mahinraza.online/v1
+      <pre class="mt-1.5 whitespace-pre-wrap break-words text-[11px] sm:text-[11.5px] leading-relaxed text-slate-300"><span class="text-teal-400">apiVersion:</span> engineer.mahinraza.com/v1
 <span class="text-teal-400">kind:</span> CloudDevOpsProfile
 <span class="text-teal-400">metadata:</span>
   <span class="text-cyan-300">name:</span> Mahin Raza (@Mahin556)
@@ -74,7 +74,7 @@ const terminalPayload = {
   <span class="text-cyan-300">platforms:</span> [AWS, GCP, Linux, Kubernetes, Docker]
   <span class="text-cyan-300">automation:</span> [Terraform, GitHub Actions, Helm, Bash, Python, Go]
   <span class="text-cyan-300">reliability:</span> [Prometheus, Grafana, OpenTelemetry, SLOs]
-  <span class="text-cyan-300">blog:</span> https://blog.mahinraza.online
+  <span class="text-cyan-300">blog:</span> https://blogs.mahinraza.com
 <span class="text-teal-400">status:</span>
   <span class="text-emerald-400">ready:</span> true  <span class="text-slate-500"># Tap a command above or type 'help'</span></pre>
     </div>
@@ -110,7 +110,7 @@ const terminalPayload = {
 
     let liveBlogs = Array.isArray(terminalPayload.blogs) ? terminalPayload.blogs.slice() : [];
 
-    // Progressively sync latest blog titles from blog.mahinraza.online
+    // Progressively sync latest blog titles from blogs.mahinraza.com
     if (terminalPayload.blogUrl) {
       fetch(terminalPayload.blogUrl + '/search-index.json', { headers: { Accept: 'application/json' } })
         .then(function (res) {
