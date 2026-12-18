@@ -32,6 +32,7 @@ export const PORTFOLIO_CONFIG = {
       "I'm a DevOps and Cloud Engineer who enjoys working with Linux, Kubernetes, and cloud technologies. I like building things, automating repetitive tasks, exploring new tools, and solving infrastructure problems.",
     email: 'mahinraza317@gmail.com',
     githubUrl: 'https://github.com/Mahin556',
+    killercodaUrl: 'https://killercoda.com/mahinraza',
     linkedinUrl: 'https://www.linkedin.com/in/mahinraza/',
     twitterUrl: 'https://x.com/mahinraza317',
     gpgKeyUrl: '/gpg.txt',
@@ -65,6 +66,11 @@ export const PORTFOLIO_CONFIG = {
     {
       label: 'GitHub',
       url: 'https://github.com/Mahin556',
+      external: true,
+    },
+    {
+      label: 'Killercoda',
+      url: 'https://killercoda.com/mahinraza',
       external: true,
     },
     {

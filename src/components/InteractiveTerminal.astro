@@ -14,6 +14,7 @@ const terminalPayload = {
   shortBio: PORTFOLIO_CONFIG.person.shortBio,
   email: PORTFOLIO_CONFIG.person.email,
   githubUrl: PORTFOLIO_CONFIG.person.githubUrl,
+  killercodaUrl: PORTFOLIO_CONFIG.person.killercodaUrl,
   linkedinUrl: PORTFOLIO_CONFIG.person.linkedinUrl,
   twitterUrl: PORTFOLIO_CONFIG.person.twitterUrl,
   gpgKeyUrl: PORTFOLIO_CONFIG.person.gpgKeyUrl,
@@ -74,6 +75,7 @@ const terminalPayload = {
   <span class="text-cyan-300">platforms:</span> [AWS, GCP, Linux, Kubernetes, Docker]
   <span class="text-cyan-300">automation:</span> [Terraform, GitHub Actions, Helm, Bash, Python, Go]
   <span class="text-cyan-300">reliability:</span> [Prometheus, Grafana, OpenTelemetry, SLOs]
+  <span class="text-cyan-300">killercoda:</span> https://killercoda.com/mahinraza
   <span class="text-cyan-300">blog:</span> https://blogs.mahinraza.com
 <span class="text-teal-400">status:</span>
   <span class="text-emerald-400">ready:</span> true  <span class="text-slate-500"># Tap a command above or type 'help'</span></pre>
@@ -221,32 +223,37 @@ const terminalPayload = {
         appendEntry(
           cmd,
           '<div class="space-y-0.5 break-all sm:break-normal">' +
-            '<div>Email    : <a href="mailto:' +
+            '<div>Email      : <a href="mailto:' +
             escapeHtml(terminalPayload.email) +
             '" class="text-teal-300 hover:underline">' +
             escapeHtml(terminalPayload.email) +
             '</a></div>' +
-            '<div>LinkedIn : <a href="' +
+            '<div>LinkedIn   : <a href="' +
             escapeHtml(terminalPayload.linkedinUrl) +
             '" target="_blank" rel="noopener noreferrer" class="text-teal-300 hover:underline">' +
             escapeHtml(terminalPayload.linkedinUrl) +
             '</a></div>' +
-            '<div>Twitter  : <a href="' +
+            '<div>Twitter    : <a href="' +
             escapeHtml(terminalPayload.twitterUrl) +
             '" target="_blank" rel="noopener noreferrer" class="text-teal-300 hover:underline">' +
             escapeHtml(terminalPayload.twitterUrl) +
             '</a></div>' +
-            '<div>GitHub   : <a href="' +
+            '<div>GitHub     : <a href="' +
             escapeHtml(terminalPayload.githubUrl) +
             '" target="_blank" rel="noopener noreferrer" class="text-teal-300 hover:underline">' +
             escapeHtml(terminalPayload.githubUrl) +
             '</a></div>' +
-            '<div>GPG Key  : <a href="' +
+            '<div>Killercoda : <a href="' +
+            escapeHtml(terminalPayload.killercodaUrl) +
+            '" target="_blank" rel="noopener noreferrer" class="text-teal-300 hover:underline">' +
+            escapeHtml(terminalPayload.killercodaUrl) +
+            '</a></div>' +
+            '<div>GPG Key    : <a href="' +
             escapeHtml(terminalPayload.gpgKeyUrl) +
             '" target="_blank" rel="noopener noreferrer" class="text-teal-300 hover:underline">' +
             escapeHtml(terminalPayload.gpgKeyUrl) +
             '</a></div>' +
-            '<div>Blog     : <a href="' +
+            '<div>Blog       : <a href="' +
             escapeHtml(terminalPayload.blogUrl) +
             '" target="_blank" rel="noopener noreferrer" class="text-teal-300 hover:underline">' +
             escapeHtml(terminalPayload.blogUrl) +
