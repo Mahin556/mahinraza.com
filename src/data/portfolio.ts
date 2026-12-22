@@ -8,8 +8,6 @@ export interface ExternalBlogPost {
   slug: string;
   title: string;
   description: string;
-  category: string;
-  categorySlug: string;
   tags: string[];
   formattedDate: string;
   readingTimeText: string;
@@ -92,8 +90,6 @@ export const FALLBACK_BLOG_POSTS: ExternalBlogPost[] = [
     title: 'How to Alert on Queue Backlog Without Paging on Batch Spikes or Idle Consumers',
     description:
       'Alert on queue age, deadlines and stalled progress while distinguishing normal batch accumulation from idle or failed consumers.',
-    category: 'Observability & Monitoring',
-    categorySlug: 'observability-monitoring',
     tags: ['Monitoring', 'Queue', 'Prometheus', 'SQS'],
     formattedDate: 'Sep 29, 2026',
     readingTimeText: '6 min read',
@@ -103,8 +99,6 @@ export const FALLBACK_BLOG_POSTS: ExternalBlogPost[] = [
     title: 'Why Dashboard Aggregation Hides Regional Outages and How to Detect Them',
     description:
       'Preserve regional failure boundaries in SLIs and dashboards, detect missing regions explicitly, and avoid global aggregates that conceal outages.',
-    category: 'Observability & Monitoring',
-    categorySlug: 'observability-monitoring',
     tags: ['Monitoring', 'Prometheus', 'Dashboard', 'SLO'],
     formattedDate: 'Sep 29, 2026',
     readingTimeText: '6 min read',
@@ -114,8 +108,6 @@ export const FALLBACK_BLOG_POSTS: ExternalBlogPost[] = [
     title: 'Why Remote Parents Have isRecording=false: Sampling and Child Spans',
     description:
       'Distinguish a non-recording remote context from the recording and sampling decisions of the local child span.',
-    category: 'Observability & Monitoring',
-    categorySlug: 'observability-monitoring',
     tags: ['OpenTelemetry', 'Sampling', 'Distributed Tracing', 'Python'],
     formattedDate: 'Sep 29, 2026',
     readingTimeText: '6 min read',
